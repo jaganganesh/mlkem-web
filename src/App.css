@@ -1,0 +1,82 @@
+.pq-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.pq-header {
+  align-items: flex-start;
+}
+
+.pq-subtitle {
+  margin: 0.35rem 0 0;
+  color: var(--text);
+  opacity: 0.85;
+}
+
+.pq-actions,
+.pq-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pq-feedback {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+}
+
+.pq-status,
+.pq-error {
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pq-error {
+  color: #b91c1c;
+}
+
+.pq-grid {
+  margin-top: 0.5rem;
+}
+
+.pq-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pq-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pq-field textarea,
+.pq-output pre {
+  font-family: var(--font-mono);
+  font-variant-ligatures: none;
+}
+
+.pq-output {
+  border-color: var(--border);
+  background-color: var(--code-bg);
+  color: var(--text-h);
+}
+
+.pq-output pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.pq-footer {
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--text);
+}

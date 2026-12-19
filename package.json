@@ -1,0 +1,51 @@
+{
+  "name": "mlkem-web",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browser-based post-quantum encryption & decryption using ML-KEM-768 (FIPS 203) + AES-256-GCM. Built in TypeScript; runs locally with zero backend.",
+  "author": "Jagan Ganesh",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src vite.config.ts",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"*.{json,md}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"*.{json,md}\"",
+    "check": "npm run format:check && npm run lint && npm run typecheck",
+    "test": "vitest run",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.2.1",
+    "bootstrap": "^5.3.9",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "husky": "^9.1.7",
+    "jsdom": "^31.3.0",
+    "lint-staged": "^15.4.3",
+    "oxlint": "^0.15.12",
+    "prettier": "^3.5.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "prettier --write",
+      "oxlint"
+    ],
+    "*.{css,json,md}": [
+      "prettier --write"
+    ]
+  }
+}
